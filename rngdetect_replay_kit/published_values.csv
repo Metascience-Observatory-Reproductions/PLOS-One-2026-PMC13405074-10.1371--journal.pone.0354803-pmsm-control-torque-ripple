@@ -1,0 +1,11 @@
+block,finding,index,location,cell_text,published,tolerance,rule,fit_tolerance,claimed,note
+F1B1,rng_s_data_eso_numpy_legacy_42,0,data.xlsx [ESO] F2,,1.332,0.0005000000005,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,1,data.xlsx [ESO] F3,,1.2445,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,2,data.xlsx [ESO] F4,,1.2002,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,3,data.xlsx [ESO] F5,,1.1715,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,4,data.xlsx [ESO] F6,,0.9898,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,5,data.xlsx [ESO] F7,,1.1069,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,6,data.xlsx [ESO] F8,,1.1469,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,7,data.xlsx [ESO] F9,,1.3812,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,8,data.xlsx [ESO] F10,,1.2711,5.0000000050000005e-05,round,0.00075000000075,1,
+F1B1,rng_s_data_eso_numpy_legacy_42,9,data.xlsx [ESO] F11,,0.9459,5.0000000050000005e-05,round,0.00075000000075,1,
