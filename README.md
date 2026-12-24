@@ -142,8 +142,8 @@ print(torque_ripple.tolist())
 - Runs 11–30 of the ESO sheet, and the switching counts and THD of runs 1–10, are not reproduced
   (see *Not explained*).
 - The paper does not say that any recorded metric was drawn from a random-number generator; the
-  only random variation it describes is the ±20% variation of the motor inductance and
-  resistance.
+  only random variation it describes for these 30 runs is the ±20% variation of the motor
+  inductance and resistance.
 
 Run and check it as described under "How to reproduce".
 
